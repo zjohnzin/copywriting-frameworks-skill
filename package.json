@@ -1,0 +1,36 @@
+{
+  "name": "copywriting-frameworks-skill",
+  "version": "1.0.0",
+  "description": "Skill de copywriting profissional (Schwartz, Hormozi, Kennedy, AIDA, PAS, HSO) para Claude Code e Codex CLI.",
+  "bin": {
+    "copywriting-frameworks-skill": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "skill/",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zjohnzin/copywriting-frameworks-skill.git"
+  },
+  "homepage": "https://github.com/zjohnzin/copywriting-frameworks-skill#readme",
+  "bugs": {
+    "url": "https://github.com/zjohnzin/copywriting-frameworks-skill/issues"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "codex",
+    "skill",
+    "copywriting",
+    "marketing",
+    "pt-br"
+  ],
+  "author": "zjohnzin",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
